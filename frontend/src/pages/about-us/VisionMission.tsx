@@ -193,7 +193,7 @@ const VisionMission = () => {
           >
 
             <h4 className="text-xl lg:text-2xl font-black font-display text-blue-100 italic uppercase leading-tight">
-              A Legacy of <span className="text-brand-gold">Transformation</span>
+              A  Legacy  of  <span className="text-brand-gold">Transformation</span>
             </h4>
 
             <p className="text-blue-100/80 font-medium font-display text-sm lg:text-base leading-relaxed">
