@@ -24,7 +24,7 @@ const PrincipalMessage = () => {
                 className="w-full h-full object-cover grayscale-0 group-hover:scale-105 transition-transform duration-[2s]"
               />
               <div className="absolute inset-x-0 bottom-0 p-8 bg-black/40 backdrop-blur-md">
-                <h2 className="text-xl font-black text-white font-display italic uppercase leading-none">Manjula Mathad</h2>
+                <h2 className="text-xl font-black text-white font-display italic uppercase leading-none">Manjula  Mathad</h2>
                 <p className="text-brand-gold font-bold text-[10px] tracking-[0.3em] uppercase font-display italic">Principal, Sri Sai Vidyalaya</p>
               </div>
             </div>
