@@ -185,7 +185,7 @@ const Home = () => {
                                 <motion.div variants={itemVariants} className="space-y-4 text-center lg:text-left">
                                     <p className="text-blue-600 font-black text-xs tracking-[0.3em] uppercase">Why Choose SRI SAI VIDYALAYA?</p>
                                     <h2 className="text-3xl lg:text-6xl font-black text-brand-navy leading-[1.2] lg:leading-[1.1]">
-                                        Nurturing Young Minds, <br className="hidden md:block" />
+                                        Nurturing Young Minds & <br className="hidden md:block" />
                                         Building Strong Foundations.
                                     </h2>
                                 </motion.div>
@@ -193,7 +193,7 @@ const Home = () => {
                                 Our institution strives to provide quality education that encourages academic excellence, moral values, discipline, creativity, and holistic development. We prepare every student with the confidence, knowledge, and skills needed for future success.
                                 </motion.p>
                                 <motion.div variants={itemVariants} className="grid grid-cols-1 sm:grid-cols-2 gap-4 lg:gap-6">
-                                    {['Safe & Supportive Learning Environment', 'Qualified & Caring Faculty', 'Holistic Development', 'Modern Learning Facilities', 'Building their carrer'].map(item => (
+                                    {['Safe & Supportive Learning Environment', 'Qualified & Caring Faculty', 'Holistic Development', 'Modern Learning Facilities', 'Building their carrer','AI & Technology-Based Learning'].map(item => (
                                         <div key={item} className="flex items-center gap-3 font-bold text-brand-navy text-sm lg:text-base group">
                                             <div className="h-6 w-6 rounded-full bg-yellow-50 flex items-center justify-center text-brand-gold shrink-0 group-hover:scale-110 transition-transform">
                                                 <CheckCircle className="w-4 h-4" />
