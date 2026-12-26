@@ -131,7 +131,7 @@ const ChairmanMessage = () => {
 
               <div className="grid gap-4">
                 {[
-                  "Born on 3rd November 1952, Sri. R. Ananda is a respected academic administrator and Chartered Accountant.",
+                  "Born on 3rd November 1952, Sri. R. Ananda is a respected Chartered Accountant and academic administrator.",
                   "Son of Sri. Y. Ramachandra — freedom fighter, former Mayor of Bangalore and Minister in the Government of Karnataka.",
                   "Raised in a values-driven family environment that emphasized discipline, education, and public service.",
                   "Inspired by his mother Smt. Saroja Ramachandra who played a vital role in shaping his character."
@@ -156,17 +156,17 @@ const ChairmanMessage = () => {
                 </div>
 
                 <h3 className="text-xl font-black font-display text-brand-navy uppercase italic">
-                  Professional <span className="text-brand-gold">Leadership</span>
+                 Distinguished Journey <span className="text-brand-gold">of Leadership</span>
                 </h3>
               </div>
 
               <div className="grid gap-4">
                 {[
-                  "Chairman, Bangalore Branch of Southern India Regional Council, ICAI",
+                  "Chairman, Bangalore Branch of Southern India Regional Council, Institution Charted Accountant Of India",
                   "President, Karnataka State Chartered Accountants Association",
                   "Member, Tax Advisory Committee, Government of Karnataka",
                   "Member, Taxation Committee, Federation of Karnataka Chambers of Commerce and Industry",
-                  "Member, University Liaison, Public Relations and IT Committees of ICAI"
+                  "Member, University Liaison, Public Relations and IT Committees of Institution Charted Accountant Of India"
                 ].map((item, idx) => (
                   <div key={idx} className="flex gap-4 group/item">
                     <div className="mt-1.5 flex-shrink-0 h-2 w-2 rounded-full bg-brand-gold group-hover/item:scale-150 transition-transform" />
@@ -193,7 +193,7 @@ const ChairmanMessage = () => {
               </div>
 
               <div className="bg-slate-50 italic border border-slate-100 rounded-2xl p-6 text-sm text-slate-600 leading-relaxed font-display">
-                As an official delegate of ICAI, he represented India internationally
+                As an official delegate of Institution Charted Accountant Of India, he represented India internationally
                 in Australia, China, Sri Lanka, Hong Kong, Malaysia, Singapore,
                 and the Middle East studying global corporate practices and
                 economic systems that enriched his administrative vision.
