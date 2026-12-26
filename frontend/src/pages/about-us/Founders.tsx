@@ -58,7 +58,7 @@ const Founders = () => {
                   </p>
 
                   <p>
-                    He held several prestigious positions during his illustrious career, including Minister in the Government of Karnataka, Mayor of the Corporation of the City of Bangalore, and Member of the Senate, Syndicate, and Academic Council of Mysore and Bangalore Universities. He also served as a Member of the Board of Pre-University Education, Government of Karnataka. In every capacity, he rendered exemplary service marked by integrity, foresight, and rare distinction.
+                    He held several prestigious positions during his illustrious career, including Mayor of the Corporation of the City of Bangalore, Minister in the Government of Karnataka, and Member of the Senate, Syndicate, and Academic Council of Mysore and Bangalore Universities. He also served as a Member of the Board of Pre-University Education, Government of Karnataka. In every capacity, he rendered exemplary service marked by integrity, foresight, and rare distinction.
                   </p>
 
                   <p>
