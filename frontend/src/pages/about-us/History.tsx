@@ -72,7 +72,7 @@ const History = () => {
               <p className="text-brand-navy font-black text-[10px] lg:text-xs tracking-[0.4em] uppercase font-display italic">Our School Legacy</p>
             </motion.div>
             <motion.h1 variants={itemVariants} className="text-3xl lg:text-6xl font-black font-display text-brand-navy leading-tight tracking-tight italic uppercase">
-              A Legacy of <span className="text-brand-gold">Learning</span>
+              A  Legacy  of  <span className="text-brand-gold">Learning</span>
             </motion.h1>
             <motion.p variants={itemVariants} className="text-slate-500 text-sm lg:text-base leading-relaxed max-w-4xl font-medium  font-display mx-auto lg:mx-0">
               SRI SAI VIDYALAYA is built on a strong foundation of quality education, discipline, values, and holistic development, with a vision to nurture young learners into confident and responsible individuals.
@@ -104,7 +104,7 @@ const History = () => {
             <div className="absolute top-0 right-0 w-32 h-32 bg-brand-gold/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 group-hover:bg-brand-gold/10 transition-colors" />
             <div className="space-y-4 text-slate-600 leading-relaxed font-bold italic font-display text-sm lg:text-base">
               <p>
-                The school believes that education extends beyond textbooks and examinations. Students are encouraged to explore their interests through sports, cultural activities, yoga, celebrations, community initiatives, and other co-curricular experiences.
+                The school believes that education should extend beyond textbooks and examinations. Students are encouraged to explore their interests through sports, cultural activities, yoga, celebrations, community initiatives, and other co-curricular experiences.
               </p>
               <p>
                 Today, SRI SAI VIDYALAYA continues to build on this vision by providing students with opportunities to learn, grow, participate, and develop the skills and values needed for a successful and responsible future.
